@@ -4,4 +4,4 @@
 rdkit==2025.3.6
 biopython==1.85
 numpy==2.2.6
-pillow==11.3.0
+pillow==13.0.0
